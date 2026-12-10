@@ -1,7 +1,7 @@
 {
   "name": "angebot",
-  "version": "1.1.0",
-  "description": "Schreibt aus Stichpunkten Angebote als PDF im eigenen Design, angepasst über eine Profil-Datei.",
+  "version": "1.2.0",
+  "description": "Schreibt Angebote als PDF im eigenen Design. Liest Handschrift und E-Mails aus und merkt sich Kunden mit Kundennummer.",
   "author": {
     "name": "FabiFabsn",
     "url": "https://github.com/FabiFabsn"

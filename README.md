@@ -3,7 +3,7 @@
 Skills für Claude Code:
 
 - **`/kurz-und-knapp`:** Claude antwortet kurz, einfach und in Stichpunkten. Auf Wunsch merkt Claude sich den Stil fürs Projekt (in der `CLAUDE.md`).
-- **`/angebot`:** Schreibt aus Stichpunkten Angebote als PDF im eigenen Design (Farbe, Schrift, Logo) oder als Kunden-Mail. Beim ersten Mal legt Claude ein Profil an (Firma, Ton, Zahlungsbedingungen, Design, Signatur). Es bleibt bei dir und landet nicht in diesem Repo.
+- **`/angebot`:** Schreibt aus Stichpunkten Angebote als PDF im eigenen Design (Farbe, Schrift, Logo) oder als Kunden-Mail. Liest auch Fotos von Handschrift und E-Mails aus und merkt sich Kunden (Kundennummer, Adresse) in einer Liste `kunden.md`, die nur auf deinem Rechner bleibt. Beim ersten Mal legt Claude ein Profil an (Firma, Ton, Zahlungsbedingungen, Design, Signatur). Es bleibt bei dir und landet nicht in diesem Repo.
 
 ## Installieren
 

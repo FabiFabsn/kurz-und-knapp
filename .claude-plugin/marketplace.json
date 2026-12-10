@@ -16,7 +16,7 @@
     {
       "name": "angebot",
       "source": "./plugins/angebot",
-      "description": "Schreibt aus Stichpunkten Angebote als PDF im eigenen Design, angepasst über eine Profil-Datei.",
+      "description": "Schreibt Angebote als PDF im eigenen Design. Liest Handschrift und E-Mails aus und merkt sich Kunden mit Kundennummer.",
       "author": {
         "name": "FabiFabsn"
       }
