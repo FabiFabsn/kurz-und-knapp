@@ -24,7 +24,7 @@
     {
       "name": "nachtschicht",
       "source": "./plugins/nachtschicht",
-      "description": "Gibt Claude einen großen Auftrag für die Nacht: sicher geprüft, als geplante Cloud-Aufgabe, aufgeteilt auf Subagenten (mit 10x-Team, wenn installiert). Ergebnis morgens als Pull Request.",
+      "description": "Gibt Claude einen großen Auftrag für die Nacht (Bauen, Bug oder Recherche): sicher geprüft, als geplante Cloud-Aufgabe, mit passenden Skills und Subagenten. Ergebnis morgens als Pull Request.",
       "author": {
         "name": "FabiFabsn"
       }
