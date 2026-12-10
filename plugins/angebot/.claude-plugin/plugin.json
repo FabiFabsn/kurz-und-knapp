@@ -1,0 +1,5 @@
+{
+  "name": "angebot",
+  "version": "1.0.0",
+  "description": "Schreibt aus Stichpunkten Angebote und Kunden-Mails, persönlich angepasst über eine Profil-Datei."
+}

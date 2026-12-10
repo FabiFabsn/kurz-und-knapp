@@ -1,11 +1,18 @@
 {
   "name": "kurz-und-knapp",
-  "owner": { "name": "kurz-und-knapp" },
+  "owner": {
+    "name": "kurz-und-knapp"
+  },
   "plugins": [
     {
       "name": "kurz-und-knapp",
       "source": "./plugins/kurz-und-knapp",
       "description": "Kurze, einfache Antworten. Merkt sich den Stil pro Projekt in der CLAUDE.md."
+    },
+    {
+      "name": "angebot",
+      "source": "./plugins/angebot",
+      "description": "Schreibt aus Stichpunkten Angebote und Kunden-Mails, persönlich angepasst über eine Profil-Datei."
     }
   ]
 }
