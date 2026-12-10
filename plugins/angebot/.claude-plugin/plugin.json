@@ -1,5 +1,9 @@
 {
   "name": "angebot",
-  "version": "1.0.0",
-  "description": "Schreibt aus Stichpunkten Angebote und Kunden-Mails, persönlich angepasst über eine Profil-Datei."
+  "version": "1.1.0",
+  "description": "Schreibt aus Stichpunkten Angebote als PDF im eigenen Design, angepasst über eine Profil-Datei.",
+  "author": {
+    "name": "FabiFabsn",
+    "url": "https://github.com/FabiFabsn"
+  }
 }

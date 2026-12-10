@@ -1,5 +1,9 @@
 {
   "name": "kurz-und-knapp",
-  "version": "1.0.0",
-  "description": "Kurze, einfache Antworten. Merkt sich den Stil pro Projekt in der CLAUDE.md."
+  "version": "1.0.1",
+  "description": "Kurze, einfache Antworten. Merkt sich den Stil pro Projekt in der CLAUDE.md.",
+  "author": {
+    "name": "FabiFabsn",
+    "url": "https://github.com/FabiFabsn"
+  }
 }

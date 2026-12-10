@@ -1,18 +1,28 @@
 {
   "name": "kurz-und-knapp",
   "owner": {
-    "name": "kurz-und-knapp"
+    "name": "FabiFabsn",
+    "url": "https://github.com/FabiFabsn"
   },
   "plugins": [
     {
       "name": "kurz-und-knapp",
       "source": "./plugins/kurz-und-knapp",
-      "description": "Kurze, einfache Antworten. Merkt sich den Stil pro Projekt in der CLAUDE.md."
+      "description": "Kurze, einfache Antworten. Merkt sich den Stil pro Projekt in der CLAUDE.md.",
+      "author": {
+        "name": "FabiFabsn"
+      }
     },
     {
       "name": "angebot",
       "source": "./plugins/angebot",
-      "description": "Schreibt aus Stichpunkten Angebote und Kunden-Mails, persönlich angepasst über eine Profil-Datei."
+      "description": "Schreibt aus Stichpunkten Angebote als PDF im eigenen Design, angepasst über eine Profil-Datei.",
+      "author": {
+        "name": "FabiFabsn"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Skills für Claude Code: kurze Antworten und Angebote als PDF im eigenen Design."
+  }
 }

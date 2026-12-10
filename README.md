@@ -3,7 +3,7 @@
 Skills für Claude Code:
 
 - **`/kurz-und-knapp`:** Claude antwortet kurz, einfach und in Stichpunkten. Auf Wunsch merkt Claude sich den Stil fürs Projekt (in der `CLAUDE.md`).
-- **`/angebot`:** Schreibt aus Stichpunkten Angebote und Kunden-Mails. Beim ersten Mal legt Claude ein Profil an (Firma, Ton, Zahlungsbedingungen, Signatur). Es bleibt bei dir und landet nicht in diesem Repo.
+- **`/angebot`:** Schreibt aus Stichpunkten Angebote als PDF im eigenen Design (Farbe, Schrift, Logo) oder als Kunden-Mail. Beim ersten Mal legt Claude ein Profil an (Firma, Ton, Zahlungsbedingungen, Design, Signatur). Es bleibt bei dir und landet nicht in diesem Repo.
 
 ## Installieren
 
@@ -17,7 +17,8 @@ In Claude Code:
 
 ## Benutzen
 
-`/angebot` tippen und die Fragen beantworten.
+`/angebot` tippen und die Fragen beantworten. Das PDF landet im Ordner `angebote/`.
+Für das PDF braucht es Google Chrome, Chromium oder Edge. Sonst öffnet Claude die Seite im Browser, und du speicherst sie mit „Drucken → Als PDF sichern“.
 
 In einem Projekt `/kurz-und-knapp` tippen. Claude stellt sofort um und fragt,
 ob es den Stil in die `CLAUDE.md` eintragen soll.
