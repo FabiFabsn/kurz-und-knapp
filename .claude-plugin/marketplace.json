@@ -20,9 +20,17 @@
       "author": {
         "name": "FabiFabsn"
       }
+    },
+    {
+      "name": "nachtschicht",
+      "source": "./plugins/nachtschicht",
+      "description": "Gibt Claude einen großen Auftrag für die Nacht: sicher geprüft, als geplante Cloud-Aufgabe, aufgeteilt auf Subagenten (mit 10x-Team, wenn installiert). Ergebnis morgens als Pull Request.",
+      "author": {
+        "name": "FabiFabsn"
+      }
     }
   ],
   "metadata": {
-    "description": "Skills für Claude Code: kurze Antworten und Angebote als PDF im eigenen Design."
+    "description": "Skills für Claude Code: kurze Antworten, Angebote als PDF und Nachtschicht-Aufträge."
   }
 }
