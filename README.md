@@ -15,6 +15,13 @@ In Claude Code:
 /plugin install angebot@kurz-und-knapp
 ```
 
+## Automatisch aktuell bleiben
+
+Einmal einschalten: In Claude Code `/plugin` öffnen, dann „Marketplaces“ → `kurz-und-knapp` → „Enable auto-update“.
+Danach holt Claude Code Updates beim Start von selbst.
+
+Von Hand geht es so: `/plugin marketplace update kurz-und-knapp`
+
 ## Benutzen
 
 `/angebot` tippen und die Fragen beantworten. Das PDF landet im Ordner `angebote/`.
