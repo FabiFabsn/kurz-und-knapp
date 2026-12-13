@@ -28,9 +28,17 @@
       "author": {
         "name": "FabiFabsn"
       }
+    },
+    {
+      "name": "aufraeumen",
+      "source": "./plugins/aufraeumen",
+      "description": "Fasst laufende Projekte und offene Punkte kurz zusammen, schließt erledigte Threads und startet bei Bedarf einen frischen Thread, um Tokens zu sparen.",
+      "author": {
+        "name": "FabiFabsn"
+      }
     }
   ],
   "metadata": {
-    "description": "Skills für Claude Code: kurze Antworten, Angebote als PDF und Nachtschicht-Aufträge."
+    "description": "Skills für Claude Code: kurze Antworten, Angebote als PDF, Nachtschicht-Aufträge und Aufräumen von Projekt-Threads."
   }
 }

@@ -5,6 +5,7 @@ Skills für Claude Code:
 - **`/kurz-und-knapp`:** Claude antwortet kurz, einfach und in Stichpunkten. Auf Wunsch merkt Claude sich den Stil fürs Projekt (in der `CLAUDE.md`).
 - **`/angebot`:** Schreibt aus Stichpunkten Angebote als PDF im eigenen Design (Farbe, Schrift, Logo) oder als Kunden-Mail. Liest auch Fotos von Handschrift und E-Mails aus und merkt sich Kunden (Kundennummer, Adresse) in einer Liste `kunden.md`, die nur auf deinem Rechner bleibt. Beim ersten Mal legt Claude ein Profil an (Firma, Ton, Zahlungsbedingungen, Design, Signatur). Es bleibt bei dir und landet nicht in diesem Repo.
 - **`/nachtschicht`:** Gib Claude abends einen großen Auftrag: Bauen, Bug oder Recherche (normal oder groß mit Deep Research). Passende Skills wie `tdd`, `code-review`, `diagnosing-bugs` oder `research` nutzt Claude, wenn sie installiert sind. Claude prüft ihn auf Gefahren, plant ihn als Cloud-Aufgabe für die Nacht und teilt die Arbeit auf Subagenten auf (mit dem Plugin 10x-Team, wenn installiert). Morgens liegt ein Pull Request bereit, `/nachtschicht ergebnis` fasst ihn zusammen.
+- **`/aufraeumen`:** Fasst in einem Claude-Projekt alle laufenden Threads kurz zusammen, schließt erledigte und startet nach deinem Ja einen frischen Thread. Spart Tokens.
 
 ## Installieren
 
@@ -15,6 +16,7 @@ In Claude Code:
 /plugin install kurz-und-knapp@kurz-und-knapp
 /plugin install angebot@kurz-und-knapp
 /plugin install nachtschicht@kurz-und-knapp
+/plugin install aufraeumen@kurz-und-knapp
 ```
 
 ## Automatisch aktuell bleiben
